@@ -1,1 +1,1 @@
-Welcome to the Chapman slack wiki!
+Welcome to the Chapman Computation Class Knowledge Base
